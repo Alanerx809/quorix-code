@@ -1,0 +1,7 @@
+venv/
+agent-space/
+chats/
+skills/
+.quorix_history
+__pycache__/
+quorix_config.json

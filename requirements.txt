@@ -1,0 +1,6 @@
+ollama>=0.5.0
+rich
+prompt_toolkit
+questionary
+httpx
+ddgs
